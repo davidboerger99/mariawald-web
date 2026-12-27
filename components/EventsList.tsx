@@ -78,6 +78,7 @@ export default function EventsList({ limit, showFilters = true, category, catego
   }, []);
 
   // wiederkehrende Sonntagsführungen als Termine erzeugen
+  
   const sundayEvents = useMemo(() => {
     if (!sundayTours || !today) return [] as EventItem[];
     const out: EventItem[] = [];
@@ -114,7 +115,7 @@ export default function EventsList({ limit, showFilters = true, category, catego
         "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen. Zelebrant: Pfarrer Prof. Dr. Christian Blumenthal.",
     }));
   }, [sundayMass, today]);
-
+    
   const shown = useMemo(() => {
     let list = [...events, ...sundayEvents, ...sundayMassEvents].sort(
       (a, b) => a.date.localeCompare(b.date) || (a.time ?? "").localeCompare(b.time ?? ""),

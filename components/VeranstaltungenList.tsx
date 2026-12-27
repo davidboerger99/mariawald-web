@@ -56,53 +56,55 @@ export default function VeranstaltungenList() {
   const [visible, setVisible] = useState(PAGE_SIZE);
 
   // wiederkehrende Termine erzeugen: Sonntags Messe + Führungen, Donnerstags Messe
+  
   const recurring = useMemo(() => {
     if (!today) return [] as EventItem[];
     const out: EventItem[] = [];
 
     // Sonntage: Heilige Messe (10:00) und zwei Klosterführungen (12:30 / 14:00)
-    for (const dISO of upcomingWeekdays(today, 0, 16)) {
-      out.push({
-        slug: `sonntagsmesse-${dISO}`,
-        title: "Heilige Messe",
-        date: dISO,
-        time: "10:00 Uhr",
-        location: "Abteikirche",
-        category: "Gottesdienst",
-        href: "/gottesdienstzeiten",
-        teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
-      });
-      for (const time of ["12:30 Uhr", "14:00 Uhr"]) {
-        out.push({
-          slug: `sonntagsfuehrung-${dISO}-${time.slice(0, 5).replace(":", "")}`,
-          title: "Klosterführung",
-          date: dISO,
-          time,
-          location: "Treffpunkt Klosterpforte",
-          category: "Führung",
-          href: "/klosterfuehrungen",
-          teaser: "Rundgang durch den ehemaligen Klausurbereich, ca. 60 Minuten.",
-        });
-      }
-    }
+    
+    //  for (const dISO of upcomingWeekdays(today, 0, 16)) {
+    //  out.push({
+    //    slug: `sonntagsmesse-${dISO}`,
+    //    title: "Heilige Messe",
+    //    date: dISO,
+    //    time: "10:00 Uhr",
+    //    location: "Abteikirche",
+    //    category: "Gottesdienst",
+    //    href: "/gottesdienstzeiten",
+    //    teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
+    //  });
+    //  for (const time of ["12:30 Uhr", "14:00 Uhr"]) {
+    //    out.push({
+    //      slug: `sonntagsfuehrung-${dISO}-${time.slice(0, 5).replace(":", "")}`,
+    //      title: "Klosterführung",
+    //      date: dISO,
+    //      time,
+    //      location: "Treffpunkt Klosterpforte",
+    //      category: "Führung",
+    //      href: "/klosterfuehrungen",
+    //      teaser: "Rundgang durch den ehemaligen Klausurbereich, ca. 60 Minuten.",
+    //    });
+    //  }
+    //}
 
     // Donnerstage: Heilige Messe (14:00)
-    for (const dISO of upcomingWeekdays(today, 4, 16)) {
-      out.push({
-        slug: `donnerstagsmesse-${dISO}`,
-        title: "Heilige Messe",
-        date: dISO,
-        time: "14:00 Uhr",
-        location: "Abteikirche",
-        category: "Gottesdienst",
-        href: "/gottesdienstzeiten",
-        teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
-      });
-    }
+    //for (const dISO of upcomingWeekdays(today, 4, 16)) {
+    //  out.push({
+    //    slug: `donnerstagsmesse-${dISO}`,
+    //    title: "Heilige Messe",
+    //    date: dISO,
+    //    time: "14:00 Uhr",
+    //    location: "Abteikirche",
+    //    category: "Gottesdienst",
+    //    href: "/gottesdienstzeiten",
+    //    teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
+    //  });
+    //}
 
     return out;
   }, [today]);
-
+  
   // alle anstehenden Termine, sortiert
   const all = useMemo(() => {
     const list = [...events, ...recurring].sort(
@@ -111,7 +113,7 @@ export default function VeranstaltungenList() {
     if (!today) return list;
     return list.filter((e) => (e.endDate ?? e.date) >= today);
   }, [recurring, today]);
-
+  
   // Monatsoptionen für das Dropdown aus den vorhandenen Terminen ableiten
   const monthOptions = useMemo(() => {
     const set = new Map<string, string>();
@@ -130,7 +132,7 @@ export default function VeranstaltungenList() {
     if (month) list = list.filter((e) => `${parts(e.date).y}-${String(parts(e.date).m).padStart(2, "0")}` === month);
     return list;
   }, [all, category, month]);
-
+  
   // beim Filterwechsel wieder von vorne anzeigen
   useEffect(() => {
     setVisible(PAGE_SIZE);
@@ -153,7 +155,7 @@ export default function VeranstaltungenList() {
       return { label: monthNames[m - 1], year: y, items };
     });
   }, [pageItems]);
-
+  
   // ICS-Kalenderdatei der sichtbaren Termine erzeugen und herunterladen
   function download() {
     const pad = (n: number) => String(n).padStart(2, "0");
@@ -206,8 +208,9 @@ export default function VeranstaltungenList() {
             }`}
           >
             Alle
-          </button>
-          {eventCategories.map((c) => (
+            </button>
+            {eventCategories.map((c) => (
+            
             <button
               key={c.label}
               type="button"
@@ -221,6 +224,7 @@ export default function VeranstaltungenList() {
               <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: c.color }} />
               {c.label}
             </button>
+            
           ))}
         </div>
 
@@ -261,6 +265,7 @@ export default function VeranstaltungenList() {
       </div>
 
       {/* Listen-Panel */}
+      
       <div className="mt-6 rounded-2xl bg-black/[0.03] px-5 py-6 sm:px-9 sm:py-8">
         <div className="flex justify-end">
           <button
@@ -269,15 +274,28 @@ export default function VeranstaltungenList() {
             className="inline-flex items-center gap-2 text-[14px] font-medium text-heading/70 transition-colors hover:text-heading"
           >
             Herunterladen
+            
+            {/* jetzt folgt der Befehl für das Druckersymbol in SVG-Umgebung*/}
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M6 9V4h12v5M6 18H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-2M6 14h12v6H6z" />
             </svg>
           </button>
         </div>
+        
 
         {groups.length === 0 && (
           <p className="py-10 text-center text-foreground/60">
-            Für diese Auswahl sind derzeit keine Veranstaltungen eingetragen.
+            Derzeit keine Veranstaltungen.<br />
+            <br />
+
+            <a
+            href="https://kloster-mariawald.de/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+            Siehe aber auch hier: www.kloster-mariawald.de
+            </a>
+                    
           </p>
         )}
 
@@ -331,6 +349,7 @@ export default function VeranstaltungenList() {
   );
 }
 
+ 
 function Chevron() {
   return (
     <svg

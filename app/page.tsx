@@ -9,7 +9,7 @@ export default function Home() {
     <>
       <Hero />
       <KlosterIntro />
-      <EventsCarousel />
+      {/* <EventsCarousel /> */}
 
 {/*      <section className="bg-white">
         <div className="mx-auto max-w-[1240px] px-5 pt-8 pb-24 lg:px-9">

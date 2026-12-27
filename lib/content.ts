@@ -181,7 +181,7 @@ export type EventItem = {
 // Kategorien mit Farbe (der Punkt vor dem Titel). Farben frei änderbar.
 export const eventCategories: { label: string; color: string }[] = [
   { label: "Gottesdienst", color: "#1e265c" },
-  { label: "Führung", color: "#7a8a99" },
+  { label: "Klosterführung", color: "#7a8a99" },
   { label: "Dialog mit der Stille", color: "#b02218" },
   { label: "Sonstige", color: "#b8912f" },
 
@@ -198,30 +198,33 @@ export const events: EventItem[] = [
   {
     slug: "dialog-mit-der-stille-2026-09-27",
     title: "Dialog mit der Stille",
-    date: "2026-09-27",
+    date: "2026-12-24",
     time: "17:30 Uhr",
     location: "Kloster Mariawald",
     category: "Dialog mit der Stille",
+    href: "/dmds-1",
     teaser: "Ein Abend der Stille und der inneren Einkehr.",
   },
   {
     slug: "dialog-mit-der-stille-2026-10-25",
     title: "Dialog mit der Stille",
-    date: "2026-10-25",
+    date: "2026-12-24",
     time: "17:30 Uhr",
     location: "Kloster Mariawald",
     category: "Dialog mit der Stille",
+    href: "dmds-2",
     teaser: "Ein Abend der Stille und der inneren Einkehr.",
   },
   {
-    slug: "dialog-mit-der-stille-2026-11-08",
-    title: "Dialog mit der Stille",
-    date: "2026-11-08",
-    time: "17:30 Uhr",
-    location: "Kloster Mariawald",
-    category: "Dialog mit der Stille",
-    teaser: "Ein Abend der Stille und der inneren Einkehr.",
+    slug: `sonntagsmesse-2027-01-03`,
+    title: "Heilige Messe",
+    date: "2026-12-24",
+    time: "10:00 Uhr",
+    location: "Abteikirche",
+    category: "Gottesdienst",
+    teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
   },
+   
 ];
 
 export type OpeningTime = { day: string; times: { time: string; name?: string }[] };
