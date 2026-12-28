@@ -30,9 +30,11 @@ export default function KlosterfuehrungenPage() {
            Der vorangehend, in recht groben Zügen, skizzierte Wert der Bücher als auch derjenige 
            der Gegenstände ist Auslöser für zwei umfangreiche Initiativen. Erstens soll der in 
            Mariawald vorhandene Bücherbestand wieder in eine funktionsfähige bzw. intakte 
-           Bibliothek überführt werden, um das – man könnte sagen – geistliche Erbe“ der Abtei 
+           Bibliothek überführt werden, um das – man könnte sagen – „geistliche Erbe“ der Abtei 
            weiterzupflegen. Zweitens soll eine Sammlung aufgebaut werden, welche verschiedenste 
-           Objekte aus dem Kloster in systematischer Weise erfasst und gesondert aufbewahrt.
+           Objekte aus dem Kloster in systematischer Weise erfasst und gesondert aufbewahrt.<br />
+           <br />
+           Bitte senden Sie eine E-Mail an: bibliothek@kloster-mariawald-ovk.de
           </p>
         </div>
 

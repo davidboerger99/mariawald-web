@@ -14,7 +14,7 @@ export default function KlosterIntro() {
             <h2 className="text-[36px] font-semibold leading-tight sm:text-[44px]">
               Die Abtei Mariawald
             </h2>
-            <div className="mt-6 max-w-xl space-y-4 text-[17px] leading-relaxed text-navy/90">
+            <div className="mt-6 max-w-xl space-y-4 text-[17px] leading-relaxed text-navy/90 text-justify">
               <p>
                 Dies ist ein Beispieltext. Der Text ist zu überarbeiten.<br />
                 <br />

@@ -95,6 +95,14 @@ export const message: MessageItem[] = [
   category: "Ort von Kirche"
 },
 
+{
+  slug: "news-4",
+  title: "Archiv",
+  date: "2027-01-01",
+  href: "/news-4", 
+  image: "/images/neuigkeiten/stammbaum.jpg",
+  category: "Ort von Kirche"
+},
 ];
 // Test-Ende
 
