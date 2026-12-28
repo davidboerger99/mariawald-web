@@ -16,7 +16,7 @@ export default function KlosterfuehrungenPage() {
         {/* Regelmäßige Sonntagsführungen */}
         <div className="rounded-2xl border border-logo-gold/50 bg-cream/60 p-6">
           <h2 className="text-[20px] font-semibold text-heading">Führungen an Sonntagen</h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-foreground/80">
+          <p className="mt-3 text-[15px] leading-relaxed text-foreground/80 text-justify">
             An Sonntagen finden um <strong>12:30 Uhr</strong> und um <strong>14:00 Uhr</strong> etwa
             60-minütige Führungen durch den ehemaligen Klausurbereich des Klosters statt. Als
             Kostenbeitrag zum Erhalt des alten Klosters bitten wir um 8 € für Erwachsene und 4 € für
