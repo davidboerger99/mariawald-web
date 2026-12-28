@@ -37,7 +37,7 @@ export default function AnreisePage() {
               <p className="mt-2 text-[15px] leading-[26px] text-foreground/85">
                 Aktuell ist die L249 zwischen Heimbach und Mariawald komplett gesperrt. Die Abtei ist
                 von Wolfgarten frei erreichbar. Von Heimbach erfolgt die Anfahrt über die L15 über
-                Schwammenaul. Es fahren bis auf Weiteres keine Busse mehr.
+                Schwammenauel. Es fahren bis auf Weiteres keine Busse mehr.
               </p>
               <p className="mt-3 text-[15px] leading-[26px] text-foreground/85">
                 Bitte ignorieren Sie die nachfolgende Anfahrtbeschreibung. Diese gilt vorerst nicht.

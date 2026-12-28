@@ -293,7 +293,7 @@ export default function VeranstaltungenList() {
             target="_blank"
             rel="noopener noreferrer"
             >
-            Siehe aber auch hier: www.kloster-mariawald.de
+            In Bezug auf Termine siehe auch: www.kloster-mariawald.de
             </a>
                     
           </p>
@@ -333,6 +333,18 @@ export default function VeranstaltungenList() {
           </section>
         ))}
       </div>
+
+<div className="mt-8 flex justify-center">
+  <a
+    href="https://kloster-mariawald.de"
+    target="_blank"
+    rel="noopener noreferrer"
+    //className="rounded-lg bg-blue-600 px-6 py-3 font-medium text-white transition hover:bg-blue-700"
+  >
+    In Bezug auf Termine siehe auch: www.kloster-mariawald.de
+  </a>
+</div>
+
 
       {hasMore && (
         <div className="mt-8 flex justify-center">

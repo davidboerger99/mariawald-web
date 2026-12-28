@@ -100,7 +100,7 @@ export default function BuchhandlungPage() {
 {/*
       <Section title="Ehrenamtliche Aktivitäten in Mariawald" moreHref="/nachrichten" moreLabel="Alle Nachrichten">
 */}
-      <Section title="Ehrenamtliche Aktivitäten in Mariawald">
+      <Section title="Aktuelle ehrenamtliche Aktivitäten in Mariawald">
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {news.slice(0, 3).map((n) => (

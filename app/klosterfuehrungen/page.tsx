@@ -24,10 +24,12 @@ export default function KlosterfuehrungenPage() {
           </p>
         </div>
 
+        {/*
         <h2 className="mt-14 text-[24px] font-semibold text-heading">Anstehende Führungen</h2>
         <div className="mt-6">
           <EventsList category="Führung" upcomingOnly sundayTours limit={10} showFilters={false} />
         </div>
+        */}
         <p className="mt-10 text-[14px] leading-relaxed text-foreground/70">
           Führungen können auch für Gruppen individuell vereinbart werden. Anmeldung über die
           Klosterpforte oder das Kontaktformular.
