@@ -195,36 +195,36 @@ export function eventCategoryColor(label: string): string {
 export const events: EventItem[] = [
   // Sondertermine (einzelne Veranstaltungen). Die wiederkehrenden
   // Sonntagstermine (Heilige Messe, Klosterführungen) werden automatisch erzeugt.
-  {
-    slug: "dialog-mit-der-stille-2026-09-27",
-    title: "Dialog mit der Stille",
-    date: "2026-12-28",
-    time: "17:30 Uhr",
-    location: "Kloster Mariawald",
-    category: "Dialog mit der Stille",
-    href: "/dmds-1",
-    teaser: "Ein Abend der Stille und der inneren Einkehr.",
-  },
-  {
-    slug: "dialog-mit-der-stille-2026-10-25",
-    title: "Dialog mit der Stille",
-    date: "2026-12-29",
-    time: "17:30 Uhr",
-    location: "Kloster Mariawald",
-    category: "Dialog mit der Stille",
-    href: "dmds-2",
-    teaser: "Ein Abend der Stille und der inneren Einkehr.",
-  },
-  {
-    slug: `sonntagsmesse-2027-01-03`,
-    title: "Heilige Messe",
-    date: "2026-12-29",
-    time: "10:00 Uhr",
-    location: "Abteikirche",
-    category: "Gottesdienst",
-    href: "sonntagsmesse",
-    teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
-  },
+  //{
+  //  slug: "dialog-mit-der-stille-2026-09-27",
+  //  title: "Dialog mit der Stille",
+  //  date: "2026-12-28",
+  //  time: "17:30 Uhr",
+  //  location: "Kloster Mariawald",
+  //  category: "Dialog mit der Stille",
+  //  href: "/dmds-1",
+  //  teaser: "Ein Abend der Stille und der inneren Einkehr.",
+  //},
+  //{
+  //  slug: "dialog-mit-der-stille-2026-10-25",
+  //  title: "Dialog mit der Stille",
+  //  date: "2026-12-29",
+  //  time: "17:30 Uhr",
+  //  location: "Kloster Mariawald",
+  //  category: "Dialog mit der Stille",
+  //  href: "dmds-2",
+  //  teaser: "Ein Abend der Stille und der inneren Einkehr.",
+  //},
+  //{
+  //  slug: `sonntagsmesse-2027-01-03`,
+  //  title: "Heilige Messe",
+  //  date: "2026-12-29",
+  //  time: "10:00 Uhr",
+  //  location: "Abteikirche",
+  //  category: "Gottesdienst",
+  //  href: "sonntagsmesse",
+  //  teaser: "Alle Freunde und Besucher der Abtei sind herzlich zur Mitfeier eingeladen.",
+  //},
    
 ];
 
