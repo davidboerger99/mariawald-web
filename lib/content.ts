@@ -48,6 +48,7 @@ export const nav: NavItem[] = [
       { label: "Kontakt", href: "/kontakt" },
       { label: "Öffnungszeiten", href: "/oeffnungszeiten"},
       { label: "Klosterführungen", href: "/klosterfuehrungen" },
+      { label: "Dialog mit der Stille", href: "/dmds-allg" },
       { label: "Anreise und Parken", href: "/anreise" },
     ],
   },

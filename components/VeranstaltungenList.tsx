@@ -288,6 +288,7 @@ export default function VeranstaltungenList() {
             Derzeit keine Veranstaltungen.<br />
             <br />
 
+            {/*
             <a
             href="https://kloster-mariawald.de/"
             target="_blank"
@@ -295,7 +296,7 @@ export default function VeranstaltungenList() {
             >
             In Bezug auf Termine siehe auch: www.kloster-mariawald.de
             </a>
-                    
+            */}        
           </p>
         )}
 
